@@ -146,3 +146,4 @@ footer { background: #2c0650; color: #e9d9f7; font-size: 14.5px; } footer .in { 
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cards a:hover { transform: none; } }
 .page > img.banner { display: block; width: 100%; max-width: 720px; border: 3px solid var(--brown); border-radius: 18px; margin: 0 0 20px; }
+.herd { display: flex; flex-wrap: wrap; gap: 4px 20px; }

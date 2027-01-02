@@ -87,7 +87,7 @@ th { background: var(--cream); font: 700 15.5px var(--head); color: var(--brown)
 th, td { padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 tr:last-child td { border-bottom: 0; }
 td.n, th.n { text-align: right; white-space: nowrap; }
-td img { width: 46px; height: 46px; object-fit: contain; vertical-align: middle; margin-right: 10px; }
+td img { width: 46px; height: 46px; max-width: none; flex: none; object-fit: contain; vertical-align: middle; margin-right: 10px; } /* max-width 100% thì cột không tính chỗ cho hình, tên đè lên cột bên cạnh trên điện thoại */
 td .name { display: inline-flex; align-items: center; font-weight: 800; }
 th button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; } th button::after { content: " ↕"; opacity: .45; }
 
